@@ -1,7 +1,4 @@
 ### **LobbySystem Wiki**
-
-***
-
 ***
 * [Features](https://github.com/Felix18100/LobbySystem/wiki/_new#features)
 * [Commands](https://github.com/Felix18100/LobbySystem/wiki/_new#commands)
