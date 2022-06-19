@@ -5,6 +5,7 @@
 * [Support](https://github.com/Felix18100/LobbySystem/wiki/_new#support)
 * [Donate](https://github.com/Felix18100/LobbySystem/wiki/_new#donate)
 * [Screenshot](https://github.com/Felix18100/LobbySystem/wiki/LobbySystem/_edit#screenshot)
+* [FAQ](https://github.com/Felix18100/LobbySystem/wiki/LobbySystem/_edit#faq)
 
 Welcome to the LobbySystem Wiki. You can find all information about the plugin here.
 * [Plugin Download](https://www.spigotmc.org/resources/%C2%ABlobbysystem%C2%BB-1-12-2-%E2%9E%A3-1-18-2-free-download.102021/)
@@ -78,3 +79,7 @@ Report for error/bug
 * ![](https://imgur.com/XOmNLB8.png)
 * ![](https://imgur.com/PrfFAzK.png)
 * ![](https://imgur.com/ygSkais.png)
+### **FAQ**
+***
+**How can you give ranks?**
+* If you want to give ranks to other players, you have to add Permission System and (PermissionEX or Luckperms) to your server. Then there is the command, e.g. for Luckperms: Enter /lp user <player> permission set <permission>. Then you already have your rank on your server.
