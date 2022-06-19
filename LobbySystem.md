@@ -5,6 +5,7 @@
 * [Commands](https://github.com/Felix18100/LobbySystem/wiki/_new#commands)
 * [Support](https://github.com/Felix18100/LobbySystem/wiki/_new#support)
 * [Donate](https://github.com/Felix18100/LobbySystem/wiki/_new#donate)
+* [Screenshot](https://github.com/Felix18100/LobbySystem/wiki/LobbySystem/_edit#screenshot)
 
 Welcome to the LobbySystem Wiki. You can find all information about the plugin here.
 * [Plugin Download](https://www.spigotmc.org/resources/%C2%ABlobbysystem%C2%BB-1-12-2-%E2%9E%A3-1-18-2-free-download.102021/)
