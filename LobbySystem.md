@@ -1,4 +1,6 @@
-### LobbySystem Wiki
+### **LobbySystem Wiki**
+
+***
 
 ***
 * [Features](https://github.com/Felix18100/LobbySystem/wiki/_new#features)
