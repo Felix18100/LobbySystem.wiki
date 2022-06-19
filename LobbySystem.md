@@ -1,0 +1,80 @@
+### LobbySystem Wiki
+
+***
+* [Features](https://github.com/Felix18100/LobbySystem/wiki/_new#features)
+* [Commands](https://github.com/Felix18100/LobbySystem/wiki/_new#commands)
+* [Support](https://github.com/Felix18100/LobbySystem/wiki/_new#support)
+* [Donate](https://github.com/Felix18100/LobbySystem/wiki/_new#donate)
+
+Welcome to the LobbySystem Wiki. You can find all information about the plugin here.
+* [Plugin Download](https://www.spigotmc.org/resources/%C2%ABlobbysystem%C2%BB-1-12-2-%E2%9E%A3-1-18-2-free-download.102021/)
+***
+### **Features**
+***
+* Scoreboard System Contains Coins System, Rank system, Website, Teamspeak, Your Name
+* Coin's system
+* Motd
+* JoinMessage
+* Ban/unban system
+* Maintenance system
+* Head/head system
+* Present System
+* Set warp system
+* Reporting system
+*  Teleport system
+*  Action bar (time)
+* Tab list
+* Playerhider
+* Command block (/pl,/bukkit, /about, ...)
+* LobbyItems
+* multiple versions available
+* Youtuber System
+
+
+***
+
+### **Commands**
+
+***
+
+* 》 /ban <player> <id> > lobby.ban
+* 》 /bc <text> > lobby.broadcast
+* 》 /build > lobby.build
+* 》/cc /chatclear > lobby.clearchat
+* 》 /coins <add, set, remove> <player> <amount> > lobby.coins
+* 》/fly > lobby.fly
+* 》/gm > lobby.gm
+* 》 /head /kopf<player> > lobby.head lobby.kopf
+* 》/ip <player> > lobby.ip
+* 》/kick <player> <grund> > lobby.kick lobby.kick.ignore lobby.kick.see
+* 》 /lobby /l /quit /hub /spawn (lobby.spawnset.error)
+* 》/ping
+* 》/present > lobby.present
+* 》/report > lobby.report.use / report.see
+* 》 /setmotd > lobby.motd
+* 》/setspawn > lobby.setspawn
+* 》/setwarp > lobby.setup
+* 》/tc <text> > lobby.teamchat / teamchat.use
+* 》/unban > lobby.unban
+* 》 /v /vanish > lobby.vanish
+* 》 /yt /youtuber
+* 》/wartung > lobby.wartung lobby.join.wartung
+
+
+***
+
+### **Support**
+[Discord Server](https://discord.gg/9WyXkPw)
+Report for error/bug
+
+***
+### **Donate**
+[Donate(Paypal)](https://www.paypal.com/paypalme/romanstaier)
+
+***
+### **Screenshot**
+***
+* ![](https://imgur.com/NaXTSQZ.png)
+* ![](https://imgur.com/XOmNLB8.png)
+* ![](https://imgur.com/PrfFAzK.png)
+* ![](https://imgur.com/ygSkais.png)
