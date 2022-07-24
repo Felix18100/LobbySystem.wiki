@@ -40,30 +40,30 @@ Welcome to the LobbySystem Wiki. You can find all information about the plugin h
 
 ***
 
-*》 /ban <player> <id> > lobby.ban
-*》 /bc <text> > lobby.broadcast
-*》 /build > lobby.build
-*》/cc /chatclear > lobby.clearchat
-*》 /coins <add, set, remove> <player> <amount> > lobby.coins
-*》/fly > lobby.fly
-*》/gm > lobby.gm
-*》 /head /kopf<player> > lobby.head lobby.kopf
-*》/ip <player> > lobby.ip
-*》/kick <player> <grund> > lobby.kick lobby.kick.ignore lobby.kick.see
-*》 /lobby /l /quit /hub /spawn (lobby.spawnset.error)
-*》/msg <name> <nachricht>​
-*》/ping
-*》/report > lobby.report.use / report.see
-*》/r <nachricht>​
-*》 /setmotd > lobby.motd
-*》/setspawn > lobby.setspawn
-*》/setwarp > lobby.setup
-*》/slowchat > lobby.slowchat.use / lobby.slowchat.bypass
-*》/tc <text> > lobby.teamchat.use
-*》/unban > lobby.unban
-*》 /v /vanish > lobby.vanish
-*》 /yt /youtuber
-*》/wartung > lobby.wartung lobby.join.wartung
+* 》 /ban <player> <id> > lobby.ban
+* 》 /bc <text> > lobby.broadcast
+* 》 /build > lobby.build
+* 》/cc /chatclear > lobby.clearchat
+* 》 /coins <add, set, remove> <player> <amount> > lobby.coins
+* 》/fly > lobby.fly
+* 》/gm > lobby.gm
+* 》 /head /kopf<player> > lobby.head lobby.kopf
+* 》/ip <player> > lobby.ip
+* 》/kick <player> <grund> > lobby.kick lobby.kick.ignore lobby.kick.see
+* 》 /lobby /l /quit /hub /spawn (lobby.spawnset.error)
+* 》/msg <name> <nachricht>​
+* 》/ping
+* 》/report > lobby.report.use / report.see
+* 》/r <nachricht>​
+* 》 /setmotd > lobby.motd
+* 》/setspawn > lobby.setspawn
+* 》/setwarp > lobby.setup
+* 》/slowchat > lobby.slowchat.use / lobby.slowchat.bypass
+* 》/tc <text> > lobby.teamchat.use
+* 》/unban > lobby.unban
+* 》 /v /vanish > lobby.vanish
+* 》 /yt /youtuber
+* 》/wartung > lobby.wartung lobby.join.wartung
 
 
 ***
