@@ -36,6 +36,14 @@ Welcome to the LobbySystem Wiki. You can find all information about the plugin h
 
 ***
 
+### **Setup**
+***
+* 1. Drag the lobby system plugin to your plugins folder.
+* 2. Then restart your server!
+* 3. Then set spawn, with which you join on the server with /setspawn
+* 4. Then set Compass with /setwarp <name> <Material/Item> <slots>
+* 5. Set another motd with /setmotd <text>
+
 ### **Commands**
 
 ***
