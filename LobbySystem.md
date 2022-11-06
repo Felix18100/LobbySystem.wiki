@@ -74,7 +74,8 @@ Report for error/bug
 
 ***
 ### **Donate**
-[Donate(Paypal)](https://www.paypal.com/paypalme/romanstaier)
+[Donate(Paypal)](
+https://www.paypal.com/paypalme/felix1810854)
 
 ***
 ### **Screenshot**
