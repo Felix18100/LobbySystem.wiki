@@ -22,8 +22,8 @@ Welcome to the LobbySystem Wiki. You can find all information about the plugin h
 * Present System
 * Set warp system
 * Reporting system
-*  Teleport system
-*  Action bar (time)
+* Teleport system
+* Action bar (time)
 * Tab list
 * Playerhider
 * Command block (/pl,/bukkit, /about, ...)
@@ -44,6 +44,11 @@ Welcome to the LobbySystem Wiki. You can find all information about the plugin h
  4. Then set Compass with /setwarp <name> <Material/Item> <slots>
  5. Set another motd with /setmotd <text>
 
+ 1. Zieh dir denn Lobbysystem Plugin auf deinen Plugins Ordner.
+ 2. Starte anschließend dein Server neu!
+ 3. Setze denn Spawn, womit du auf dem Server Joinst mit /setspawn
+ 4. Setze denn Compass mit /setwarp <name> <Material/Item> <slots>
+ 5. Setze noch ein Motd mit /setmotd <text>
 ### **Commands**
 
 ***
